@@ -2,7 +2,7 @@
 
 [![Paper](https://img.shields.io/badge/Paper-ACL%20Findings%202026-4285F4.svg?style=for-the-badge)](http://arxiv.org/abs/2604.24645)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-EA4335.svg?style=for-the-badge)](https://huggingface.co/datasets/soyeonbot/K-MetBench)
-[![Leaderboard](https://img.shields.io/badge/Code-GitHub-FBBC05.svg?style=for-the-badge)](https://kmetbench.github.io)
+[![Leaderboard](https://img.shields.io/badge/Leaderboard-GitHub-FBBC05.svg?style=for-the-badge)](https://kmetbench.github.io)
 [![Citation](https://img.shields.io/badge/Citation-BibTeX-34A853.svg?style=for-the-badge)](#citation)
 
 This repository is the private canonical K-MetBench workspace. Use it to curate
