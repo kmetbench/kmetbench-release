@@ -1,0 +1,14 @@
+# Evaluation artifacts and local-only operational scripts
+results/
+data/
+scripts/eval/
+
+# Backups and editor cruft
+*.bak_*
+*.swp
+.DS_Store
+
+# Python / uv
+.venv/
+__pycache__/
+*.pyc
