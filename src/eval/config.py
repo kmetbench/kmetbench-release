@@ -12,8 +12,8 @@ DEFAULT_RESULTS_ROOT = EVALUATION_RESULTS_ROOT
 
 PROMPT_RUNTIME_DEFAULTS: dict[str, dict[str, int]] = {
     "advanced": {
-        "max_tokens": 4096,
-        "max_model_len": 8192,
+        "max_tokens": 8192,
+        "max_model_len": 16384,
     },
     "reasoning": {
         "max_tokens": 8192,

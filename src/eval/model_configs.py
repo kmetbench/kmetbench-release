@@ -9,7 +9,7 @@ import yaml
 from .parsing import get_safe_name
 from src.utils.repo_layout import MODEL_CONFIG_ROOT
 
-MODEL_CONFIG_GROUPS = ("api", "hf", "vllm")
+MODEL_CONFIG_GROUPS = ("api", "hf", "vllm", "sglang")
 
 
 @dataclass

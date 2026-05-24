@@ -1,0 +1,34 @@
+metadata:
+  release_date: "2026-02"
+  model_size: 9
+  context_window: 262144
+  max_output_tokens: null
+  modality: "vlm"
+  is_reasoning: true
+  huggingface_url: "https://huggingface.co/Qwen/Qwen3.5-9B"
+
+model:
+  name: "Qwen/Qwen3.5-9B"
+  client: "openai"
+  engine: "sglang"
+  base_url: "http://127.0.0.1:8331/v1"
+  api_key_env: "EMPTY"
+  is_vlm: true
+  params:
+    max_tokens: null
+    temperature: null
+    top_p: 0.95
+
+prompt_overrides:
+  advanced:
+    temperature: 0.1
+  reasoning:
+    temperature: 1.0
+
+sglang:
+  mem_fraction_static: 0.85
+  visible_devices: "0"
+  port: 8331
+  host: "0.0.0.0"
+  context_length: 32768
+  tensor_parallel_size: 1

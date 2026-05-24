@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 from pathlib import Path
 
 from .config import is_multimodal_model
@@ -85,4 +86,13 @@ def filter_items_for_run(items: list[Item], prompt_type: str, model_key: str) ->
         filtered = [item for item in filtered if item.rationale]
     if not is_multimodal_model(model_key):
         filtered = [item for item in filtered if not item.multimodal]
+
+    # Honor KMETBENCH_MODALITY_FILTER for hybrid backends:
+    # text-only vLLM serves run with KMETBENCH_MODALITY_FILTER=text_only,
+    # HF transformers eval for multimodal runs with KMETBENCH_MODALITY_FILTER=multimodal_only.
+    modality_filter = os.environ.get("KMETBENCH_MODALITY_FILTER", "").lower()
+    if modality_filter == "text_only":
+        filtered = [item for item in filtered if not item.multimodal]
+    elif modality_filter == "multimodal_only":
+        filtered = [item for item in filtered if item.multimodal]
     return filtered

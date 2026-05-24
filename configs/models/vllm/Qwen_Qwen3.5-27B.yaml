@@ -1,0 +1,34 @@
+metadata:
+  release_date: "2026-02"
+  model_size: 27
+  context_window: 262144
+  max_output_tokens: null
+  modality: "vlm"
+  is_reasoning: true
+  huggingface_url: "https://huggingface.co/Qwen/Qwen3.5-27B"
+
+model:
+  name: "Qwen/Qwen3.5-27B"
+  client: "openai"
+  engine: "vllm"
+  base_url: "http://127.0.0.1:8232/v1"
+  api_key_env: "EMPTY"
+  is_vlm: true
+  params:
+    max_tokens: null
+    temperature: null
+    top_p: 0.95
+
+prompt_overrides:
+  advanced:
+    temperature: 0.1
+  reasoning:
+    temperature: 1.0
+
+vllm:
+  gpu_memory_utilization: 0.92
+  visible_devices: "1,2"
+  port: 8232
+  host: "0.0.0.0"
+  max_model_len: 16384
+  tensor_parallel_size: 2

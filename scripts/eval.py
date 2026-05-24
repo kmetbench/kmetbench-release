@@ -23,7 +23,7 @@ from src.eval.model_configs import list_model_config_entries, load_model_config
 from src.eval.pipeline import PROMPT_CHOICES
 from src.eval.public_protocol import PUBLIC_DATA_CHOICES, PUBLIC_PROMPT_CHOICES
 
-OPENAI_COMPATIBLE_ENGINES = {"api", "vllm"}
+OPENAI_COMPATIBLE_ENGINES = {"api", "vllm", "sglang"}
 TRANSFORMERS_ENGINES = {"transformers"}
 
 
