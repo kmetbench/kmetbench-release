@@ -1,0 +1,19 @@
+metadata:
+  release_date: "2026-12-04"
+  model_size: 35
+  context_window: 1048576
+  modality: "vlm"
+  is_reasoning: true
+  huggingface_url: "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+
+model:
+  name: "Qwen/Qwen4-35B-A3B"
+  client: "openai"
+  engine: "api"
+  base_url: "http://127.0.0.1:18264/v1"
+  api_key_env: "EMPTY"
+  is_vlm: true
+  params:
+    temperature: 1.0
+    top_p: 0.95
+    max_tokens: 8192
