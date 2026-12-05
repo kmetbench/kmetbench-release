@@ -10,7 +10,7 @@ model:
   name: "Qwen/Qwen4-35B-A3B"
   client: "openai"
   engine: "api"
-  base_url: "http://127.0.0.1:18264/v1"
+  base_url: "http://127.0.0.1:18102/v1"
   api_key_env: "EMPTY"
   is_vlm: true
   params:
