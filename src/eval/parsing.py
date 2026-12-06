@@ -49,7 +49,11 @@ def _extract_choice_from_freeform_text(text: str) -> int:
     if not text:
         return -1
 
-    tail = strip_think_tags(text)[-2000:]
+    answer_text = strip_think_tags(text)
+    if re.fullmatch(r"[1-5]", answer_text):
+        return int(answer_text)
+
+    tail = answer_text[-2000:]
     direct_patterns = [
         r"(?:정답|답)\s*(?:은|:)?\s*(?:선택지|보기|옵션|option)?\s*([1-5])",
         r"(?:final answer|answer)\s*(?:is|:)?\s*(?:option\s*)?([1-5])",
