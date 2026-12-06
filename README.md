@@ -18,7 +18,7 @@ Dynamics (P3), Climatology (P4), and Atmospheric Physics (P5).
 
 ## Updates
 
-- **[2026/12/06]** Qwen4-35B-A3B (high reasoning effort, model release 2026-12-04) answered 1,454 of 1,774 questions correctly (81.96%). Gemini 2.5 Pro scored its reasoning 16.13/20 (80.64/100) across 141 questions. [K-MetBench leaderboard](https://kmetbench.github.io/)
+- **[2026/12/06]** Qwen4-35B-A3B (high reasoning effort, model release 2026-12-04) answered 1,506 of 1,774 questions correctly (84.89%). The accuracy run used an initial output limit of 8,192 tokens. The 64 truncated answers were evaluated once more with limits of 27,978 to 32,600 tokens. The retry recovered 29 correct answers, and reading 25 original single-digit answers recovered 23 more. Gemini 2.5 Pro scored reasoning 16.13/20 (80.64/100) across 141 questions. [K-MetBench leaderboard](https://kmetbench.github.io/)
 
 - **[2026/04/21]** Finalized the `v1.1.0` release metadata: the canonical
   dataset filename is `data/kmetbench.json`.
